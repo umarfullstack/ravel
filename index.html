@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <header class="flex items-center justify-between px-[70px] py-[24px] bg-[#f8f8f8]">
+  
+
+  <a href="#" class="flex items-center gap-3">
+    <img src="./images/logo (1).png" alt="Ravel">
+  </a>
+
+
+  <nav>
+    <ul class="flex items-center gap-[55px] text-[16px] text-[#4a4a4a]">
+      <li><a href="#" class="hover:text-black">Destination</a></li>
+      <li><a href="#" class="hover:text-black">Offer</a></li>
+      <li><a href="#" class="hover:text-black">Tour</a></li>
+      <li><a href="#" class="hover:text-black">Blog</a></li>
+    </ul>
+  </nav>
+
+
+  <div class="flex items-center gap-8">
+    
+    <a href="#" class="flex items-center gap-2 text-[#4a4a4a]">
+      <img src="./images/user.png" alt="User" class="w-5 h-5">
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          d="M5.121 17.804A9 9 0 1118.879 17.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+        />
+      </svg>
+      <span class="text-[15px]">My Account</span>
+    </a>
+
+    <button>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="w-5 h-5 text-[#4a4a4a]"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <circle cx="11" cy="11" r="7" stroke-width="1.8"/>
+        <path
+          stroke-linecap="round"
+          stroke-width="1.8"
+          d="M20 20L17 17"
+        />
+      </svg>
+    </button>
+
+  </div>
+
+</header>
+
+<section class="px-[100px] bg-[#f8f8f8]">
+    <img
+        src="images/Hero banner+search.png"
+        alt="Travel"
+        class="w-full h-[920px] object-cover"
+    >
+</section>
+
+
+<section class="max-w-[1140px] mx-auto pt-[90px]">
+  <div class="grid grid-cols-4 gap-6">
+
+    <div class="bg-[#fafafa] h-[230px] flex flex-col items-center justify-center text-center">
+      <img src="./images/map 1.png" alt="" class="w-[70px]">
+      <h3 class="mt-4 text-[18px] font-bold text-[#2c2c2c]">
+        Choose Destination
+      </h3>
+      <p class="mt-3 text-[13px] text-[#a0a0a0] leading-6">
+        Lorem Ipsum is simply dummy<br>
+        text of the printing setting
+      </p>
+    </div>
+
+    <div class="bg-[#fafafa] h-[230px] flex flex-col items-center justify-center text-center">
+      <img src="./images/binocular 1.png" alt="" class="w-[70px]">
+      <h3 class="mt-4 text-[18px] font-bold text-[#2c2c2c]">
+        Explore The Place
+      </h3>
+      <p class="mt-3 text-[13px] text-[#a0a0a0] leading-6">
+        Lorem Ipsum is simply dummy<br>
+        text of the printing setting
+      </p>
+    </div>
+
+    <div class="bg-[#f1f1f1] h-[230px] flex flex-col items-center justify-center text-center">
+      <img src="./images/backpack 1.png" alt="" class="w-[70px]">
+      <h3 class="mt-4 text-[18px] font-bold text-[#2c2c2c]">
+        Start Your Journey
+      </h3>
+      <p class="mt-3 text-[13px] text-[#a0a0a0] leading-6">
+        Lorem Ipsum is simply dummy<br>
+        text of the printing setting
+      </p>
+    </div>
+
+    <div class="bg-[#fafafa] h-[230px] flex flex-col items-center justify-center text-center">
+      <img src="./images/ukelele 1.png" alt="" class="w-[70px]">
+      <h3 class="mt-4 text-[18px] font-bold text-[#2c2c2c]">
+        Let's Enjoy
+      </h3>
+      <p class="mt-3 text-[13px] text-[#a0a0a0] leading-6">
+        Lorem Ipsum is simply dummy<br>
+        text of the printing setting
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="max-w-[1140px] mx-auto py-[120px] relative">
+
+  <div class="absolute right-[-120px] top-[40px] w-[460px] h-[370px] bg-[#f7f7f7] -z-10"></div>
+
+  <div class="grid grid-cols-[280px_1fr] gap-52 items-center">
+
+    <div>
+      <h2 class="text-[54px] leading-[1.15] font-bold text-[#2c2c2c]">
+        Top<span class="text-[#ff7357]">Destinations</span><br>
+        In The World
+      </h2>
+
+      <p class="mt-8 text-[#9d9d9d] text-[14px] leading-7">
+        It is a long established fact that a reader will be the
+        distracted by the readable content of a page when
+        looking at its layout from it.
+      </p>
+
+      <button class="mt-10 w-[160px] h-[50px] bg-[#ff7357] text-white text-[14px]">
+        Discover More
+      </button>
+    </div>
+
+    <div class="flex gap-4">
+
+      <div class="relative overflow-hidden w-[260px] h-[380px]">
+        <img src="./images/place 1.png" alt="" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+      </div>
+
+      <div class="relative overflow-hidden w-[260px] h-[380px]">
+        <img src="./images/place 2.png" alt="" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+      </div>
+
+      <div class="relative overflow-hidden w-[260px] h-[380px]">
+        <img src="./images/place 3.png" alt="" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section class="max-w-[1140px] mx-auto py-[120px]">
+  <div class="grid grid-cols-2 items-center gap-20">
+
+
+    <div class="relative flex justify-center">
+
+
+      <div class="absolute top-[-32px] right-[90px] w-[86px] h-[86px] bg-[#f7c541] rounded-lg"></div>
+
+
+      <div class="absolute left-[-10px] top-[210px] w-[34px] h-[34px] border-[5px] border-[#ff6464] rounded-full"></div>
+
+
+      <div class="absolute left-[20px] bottom-[-45px] grid grid-cols-4 gap-4">
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+        <span class="w-[5px] h-[5px] bg-[#a7c3ff] rounded-full"></span>
+      </div>
+
+
+      <img
+        src="./images/lighthouse 1.png"
+        alt=""
+        class="relative z-10 w-[430px] h-[500px] object-cover"
+      >
+
+    </div>
+
+
+    <div>
+
+      <h2 class="text-[56px] leading-[1.2] font-bold text-[#2f2f2f]">
+        We Offering In Total 793
+        Tours Out The World
+      </h2>
+
+      <div class="mt-14 space-y-10">
+
+        <div>
+          <div class="flex gap-6">
+            <div>
+              <img src="images/Group 2 (1).png" alt="">
+            </div>
+
+            <div>
+              <h3 class="text-[18px] font-bold text-[#2f2f2f]">
+                Best Travel Guide Always For Your Services
+              </h3>
+
+              <p class="mt-4 text-[14px] leading-7 text-[#9a9a9a] max-w-[430px]">
+                Travel has helped us to understands the meaning
+                of life and it has helped us become better people.
+                Each time we travel, we see the world with new eyes.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-8 border-b border-[#ededed]"></div>
+        </div>
+
+        <div>
+          <div class="flex items-center gap-6">
+            <div>
+              <img src="images/Group 3.png" alt="">
+            </div>
+
+            <h3 class="text-[18px] font-bold text-[#2f2f2f]">
+              World Class Services Provide For You
+            </h3>
+          </div>
+
+          <div class="mt-8 border-b border-[#ededed]"></div>
+        </div>
+
+        <div class="flex items-center gap-6">
+          <div class="w-[52px] h-[52px] bg-[#fff7df] rounded-lg flex items-center justify-center text-xl">
+            <img src="images/Group 4.png" alt="">
+          </div>
+
+          <h3 class="text-[18px] font-bold text-[#2f2f2f]">
+            24/7 Strong Customer Support
+          </h3>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="py-24 bg-[#f8f8f8]">
+  <div class="max-w-7xl mx-auto px-6">
+    
+    <h2 class="text-center text-5xl font-bold mb-20">
+      Choose Your Destination
+    </h2>
+
+    <div class="flex justify-center items-center gap-8">
+
+
+      <div class="mt-24">
+        <img src="./images/place 01.png" alt="" class="w-[260px] h-[380px] object-cover">
+      </div>
+
+
+      <div>
+        <img src="./images/place 2 (1).png" alt="" class="w-[260px] h-[380px] object-cover">
+      </div>
+
+
+      <div class="mt-24">
+        <img src="./images/place 3 (1).png" alt="" class="w-[260px] h-[380px] object-cover">
+      </div>
+
+      </div>
+
+    </div>
+
+    <div class="flex justify-center mt-12">
+      <button class="bg-[#ff7757] text-white px-8 py-4">
+        View All Places
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<section class="relative bg-[#f7f7f7] py-28 overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6">
+
+
+    <div class="text-center mb-20">
+      <h2 class="font-serif text-[54px] leading-[1.1] font-bold text-[#222]">
+        What Our Happy Customers
+        <br />
+        Say About Us
+      </h2>
+    </div>
+
+    <div class="relative flex justify-center items-center min-h-[500px]">
+
+
+      <div
+        class="absolute left-[70px] top-[140px] w-[48px] h-[48px] rounded-full border-[4px] border-[#f7b731] shadow-[0_0_20px_rgba(247,183,49,0.35)] overflow-hidden"
+      >
+        <img src="https://i.pravatar.cc/80?img=32" class="w-full h-full object-cover">
+      </div>
+
+
+      <div
+        class="absolute left-[180px] top-[70px] w-[44px] h-[44px] rounded-full border-[4px] border-[#c056ff] shadow-[0_0_20px_rgba(192,86,255,0.4)] overflow-hidden"
+      >
+        <img src="https://i.pravatar.cc/80?img=47" class="w-full h-full object-cover">
+      </div>
+
+
+      <div
+        class="absolute left-[220px] top-[240px] w-[58px] h-[58px] rounded-full border-[5px] border-[#ff4d73] shadow-[0_0_25px_rgba(255,77,115,0.45)] overflow-hidden"
+      >
+        <img src="https://i.pravatar.cc/100?img=15" class="w-full h-full object-cover">
+      </div>
+
+
+      <div
+        class="absolute left-[85px] bottom-[90px] w-[58px] h-[58px] rounded-full border-[5px] border-[#5d4fff] shadow-[0_0_25px_rgba(93,79,255,0.45)] overflow-hidden"
+      >
+        <img src="https://i.pravatar.cc/100?img=13" class="w-full h-full object-cover">
+      </div>
+
+
+      <div class="relative z-20">
+
+        <div
+          class="w-[560px] bg-white shadow-[0_10px_35px_rgba(0,0,0,0.05)]"
+        >
+          <div class="h-[8px] bg-[#ff7757]"></div>
+
+          <div class="px-16 py-14 text-center">
+
+            <img
+              src="https://i.pravatar.cc/120?img=12"
+              class="w-[56px] h-[56px] rounded-full mx-auto"
+            />
+
+            <h3 class="mt-4 text-[30px] font-bold text-[#222]">
+              Md Shamim Hossain
+            </h3>
+
+            <p class="text-[#ff7757] text-sm font-medium mt-1">
+              UI/UX Designer
+            </p>
+
+            <p
+              class="max-w-[420px] mx-auto text-[#777] text-[18px] leading-9 mt-10"
+            >
+              Jetrips Hotel is an excellent choice for anybody
+              considering hosting their events there. Top level
+              facilities and excellent staff make for a brilliant
+              environment within which to operate. The hotel is
+              meticulous in its planning.
+            </p>
+
+            <div class="flex justify-center gap-3 mt-10">
+              <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+              <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+
+              <span
+                class="w-4 h-4 rounded-full border-2 border-[#ff7757] flex items-center justify-center"
+              >
+                <span class="w-2 h-2 rounded-full bg-[#ff7757]"></span>
+              </span>
+
+              <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+            </div>
+
+          </div>
+        </div>
+
+
+        <div
+          class="absolute -right-24 bottom-[-55px] w-[170px] h-[170px] rounded-full bg-[#ffeef0] opacity-70 -z-10"
+        ></div>
+
+      </div>
+
+
+      <div
+        class="absolute right-[130px] top-[70px] w-[62px] h-[62px] rounded-full border-[5px] border-[#2d9cff] shadow-[0_0_25px_rgba(45,156,255,0.45)] overflow-hidden"
+      >
+        <img src="https://i.pravatar.cc/100?img=19" class="w-full h-full object-cover">
+      </div>
+
+
+      <div
+        class="absolute right-[260px] top-[240px] w-[52px] h-[52px] rounded-full border-[4px] border-[#f7b731] shadow-[0_0_20px_rgba(247,183,49,0.35)] overflow-hidden"
+      >
+        <img src="https://i.pravatar.cc/80?img=26" class="w-full h-full object-cover">
+      </div>
+
+
+      <div
+        class="absolute right-[100px] bottom-[70px] w-[58px] h-[58px] rounded-full border-[5px] border-[#63d64b] shadow-[0_0_25px_rgba(99,214,75,0.4)] overflow-hidden"
+      >
+        <img src="https://i.pravatar.cc/100?img=60" class="w-full h-full object-cover">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="bg-[#f8f8f8] pt-24">
+
+
+  <div class="max-w-6xl mx-auto px-6">
+    <div
+      class="relative overflow-hidden rounded-sm bg-gradient-to-r from-cyan-100 to-lime-200 min-h-[320px] flex items-center justify-between px-20"
+    >
+
+
+      <div class="max-w-md">
+        <h2 class="font-serif text-[52px] leading-tight font-bold text-[#222]">
+          Download Now Travel
+          <br />
+          Community Apps
+        </h2>
+
+        <div class="flex gap-4 mt-10">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+            class="h-12"
+          />
+
+          <img
+            src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+            class="h-12"
+          />
+        </div>
+      </div>
+
+
+      <div class="relative hidden lg:block">
+
+
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/744/744465.png"
+          class="absolute -top-24 left-0 w-72 rotate-[-12deg]"
+        />
+
+
+        <div
+          class="absolute right-20 top-0 w-[170px] h-[340px] bg-white rounded-[35px] shadow-2xl"
+        ></div>
+
+
+        <div
+          class="relative z-10 w-[180px] h-[360px] bg-white rounded-[35px] shadow-2xl flex items-center justify-center"
+        >
+          <img
+            src="images/Group 5.png"
+            class="w-24"
+          />
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <div class="max-w-6xl mx-auto px-6 py-24">
+
+    <div class="grid lg:grid-cols-4 gap-16">
+
+
+      <div>
+        <div class="flex items-center gap-3">
+          <img src="./images/logo (1).png" alt="Ravel" class="w-60 h-16">
+        </div>
+
+        <p class="text-gray-500 mt-8 leading-8">
+          You can dream, create, design, and build
+          the most wonderful place.
+        </p>
+
+        <div class="space-y-4 mt-8 text-gray-500">
+
+          <div class="flex items-center gap-3">
+            <span><img src="images/Vector (1).png" alt="Phone" class="w-4 h-4">
+            </span>
+            <span>+0123 456 987, +0123 456 987</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span><img src="images/Vector (2).png" alt="Email" class="w-7 h-4">
+            </span>
+            <span>yourmailaddress@gmail.com</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span><img src="images/Union.png" alt="Location" class="w-4 h-4">
+            </span>
+            <span>www.yourwebsite.com</span>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div>
+        <h4 class="font-serif text-3xl font-bold mb-8">
+          Quick Links
+        </h4>
+
+        <ul class="space-y-5 text-gray-500">
+          <li>About Us</li>
+          <li>Destinations</li>
+          <li class="text-[#ff7757]">Latest Blog</li>
+          <li>Our Team</li>
+          <li>Contact Us</li>
+        </ul>
+      </div>
+
+
+      <div>
+        <h4 class="font-serif text-3xl font-bold mb-8">
+          Support
+        </h4>
+
+        <ul class="space-y-5 text-gray-500">
+          <li>Customer Support</li>
+          <li>Privacy Policy</li>
+          <li>Terms & Condition</li>
+          <li>Forum</li>
+          <li>Tour Guide</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-serif text-3xl font-bold mb-8">
+          Newsletter
+        </h4>
+
+        <input
+          type="email"
+          placeholder="Email Address"
+          class="w-full h-14 bg-white border border-gray-200 px-4 outline-none"
+        />
+
+        <button
+          class="mt-4 bg-[#ff7757] text-white px-8 py-4 hover:bg-[#ff6845] transition"
+        >
+          Subscribe Now
+        </button>
+      </div>
+
+    </div>
+
+
+    <div class="border-t mt-20 pt-8 text-center text-gray-400">
+      Copyright ©2026 Ravel. Designed by
+      <span class="text-[#ff7757] font-medium">
+        Md Shamim Hossain
+      </span>
+    </div>
+
+  </div>
+
+</footer>
+    
+</body>
+</html>
